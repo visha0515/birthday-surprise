@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Surprise</title>
+
+<style>
+body{
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family: Arial, sans-serif;
+    text-align:center;
+    padding-top:100px;
+    color:white;
+}
+
+#message{
+    font-size:28px;
+    cursor:pointer;
+    background:white;
+    color:#ff4b7d;
+    padding:20px 40px;
+    border-radius:15px;
+    display:inline-block;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+#message:hover{
+    transform:scale(1.05);
+}
+
+#videoContainer{
+    display:none;
+    margin-top:40px;
+}
+
+video{
+    width:70%;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<h1>💌 A Secret Message For You</h1>
+
+<div id="message" onclick="showVideo()">
+Click here to open your birthday surprise 🎁
+</div>
+
+<div id="videoContainer">
+    <h2>🎂 Happy Birthday Dear BROOOO 🎂</h2>
+    <video controls autoplay>
+        <source src="birthdayvideo.mp4" type="video/mp4">
+    </video>
+
+    <p style="margin-top:20px;font-size:20px;">
+    May your life be filled with happiness, love, and success. 💖  
+    Happy Birthday!
+    </p>
+</div>
+
+<script>
+function showVideo(){
+    document.getElementById("message").style.display="none";
+    document.getElementById("videoContainer").style.display="block";
+}
+</script>
+
+</body>
+</html>
